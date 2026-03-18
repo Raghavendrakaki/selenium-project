@@ -11,7 +11,7 @@ import org.testng.annotations.Test;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 
-public class LaunchMercuryTours {
+public class LaunchMercuryToursTest {
 
 	@Test
     public static void myTest() throws InterruptedException {
