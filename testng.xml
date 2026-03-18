@@ -5,7 +5,7 @@
     <test name="LaunchMercuryToursTest">
 
         <classes>
-            <class name="com.maven.LaunchMercuryTours"/>
+            <class name="com.maven.LaunchMercuryToursTest"/>
         </classes>
 
     </test>

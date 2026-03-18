@@ -4,7 +4,7 @@ package com.maven;
 
 import org.testng.TestNG;
 
-public class TestRunner {
+public class TestRunnerTest {
 
     public static void main(String[] args) {
 
@@ -12,7 +12,7 @@ public class TestRunner {
 
         // Run specific test classes
         Class[] testClasses = new Class[] {
-        		LaunchMercuryTours.class,
+        		LaunchMercuryToursTest.class,
         };
 
         testng.setTestClasses(testClasses);
