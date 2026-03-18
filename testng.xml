@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="MercuryToursSuite">
+
+    <test name="LaunchMercuryToursTest">
+
+        <classes>
+            <class name="com.maven.LaunchMercuryTours"/>
+        </classes>
+
+    </test>
+
+</suite>
